@@ -419,3 +419,14 @@
 [2026-11-26 15:28:45] 更新完成 [已收盘] 共 316 只 / 有效 311 只 / 数据源 延时行情 push2delay.eastmoney.com（约滞后几分钟）
 [2026-11-27 15:25:44] 已冻结当日收盘最终名单 2026-11-27（Top 20，有效 310 只）
 [2026-11-27 15:25:44] 更新完成 [已收盘] 共 316 只 / 有效 310 只 / 数据源 延时行情 push2delay.eastmoney.com（约滞后几分钟）
+[2026-11-30 15:01:42] 抓取失败 [https://push2delay.eastmoney.com] 第2页 (IRM): Response status code does not indicate success: 502 (Bad Gateway).
+[2026-11-30 15:01:52] 数据源 [https://push2delay.eastmoney.com] 仅返回部分数据 100/316
+[2026-11-30 15:01:58] 抓取失败 [https://push2.eastmoney.com] 第1页 (IRM): The request was canceled due to the configured HttpClient.Timeout of 6 seconds elapsing.
+[2026-11-30 15:02:00] 抓取失败 [https://push2.eastmoney.com] 第1页 (curl): Conversion from JSON failed with error: Unexpected character encountered while parsing value: <. Path '', line 0, position 0.
+[2026-11-30 15:02:04] 抓取失败 [https://1.push2.eastmoney.com] 第1页 (IRM): An error occurred while sending the request.
+[2026-11-30 15:02:07] 抓取失败 [https://2.push2.eastmoney.com] 第1页 (IRM): Response status code does not indicate success: 502 (Bad Gateway).
+[2026-11-30 15:02:12] 抓取失败 [https://3.push2.eastmoney.com] 第1页 (IRM): An error occurred while sending the request.
+[2026-11-30 15:02:16] 抓取失败 [https://4.push2.eastmoney.com] 第1页 (IRM): An error occurred while sending the request.
+[2026-11-30 15:02:20] 抓取失败 [https://5.push2.eastmoney.com] 第1页 (IRM): Response status code does not indicate success: 502 (Bad Gateway).
+[2026-11-30 15:02:25] 抓取失败 [https://82.push2.eastmoney.com] 第1页 (IRM): Response status code does not indicate success: 502 (Bad Gateway).
+[2026-11-30 15:02:26] 更新完成 [交易中] 共 110 只 / 有效 100 只 / 数据源 延时行情 push2delay.eastmoney.com（约滞后几分钟）
