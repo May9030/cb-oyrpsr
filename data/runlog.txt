@@ -458,3 +458,5 @@
 [2026-12-08 18:19:27] 抓取失败 [https://5.push2.eastmoney.com] 第1页 (IRM): An error occurred while sending the request.
 [2026-12-08 18:19:34] 抓取失败 [https://82.push2.eastmoney.com] 第1页 (IRM): An error occurred while sending the request.
 [2026-12-08 18:19:34] 休市：最新行情非今天（节假日），跳过
+[2026-12-09 18:21:55] 已冻结当日收盘最终名单 2026-12-09（Top 20，有效 308 只）
+[2026-12-09 18:21:56] 更新完成 [已收盘] 共 314 只 / 有效 308 只 / 数据源 延时行情 push2delay.eastmoney.com（约滞后几分钟）
