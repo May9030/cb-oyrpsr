@@ -515,3 +515,5 @@
 [2026-12-25 13:07:36] 抓取失败 [https://5.push2.eastmoney.com] 第1页 (IRM): An error occurred while sending the request.
 [2026-12-25 13:07:44] 抓取失败 [https://82.push2.eastmoney.com] 第1页 (IRM): The request was canceled due to the configured HttpClient.Timeout of 6 seconds elapsing.
 [2026-12-25 13:07:45] 休市：行情未更新（节假日或非交易时段），跳过
+[2026-12-25 20:10:28] 已冻结当日收盘最终名单 2026-12-25（Top 20，有效 301 只）
+[2026-12-25 20:10:29] 更新完成 [已收盘] 共 309 只 / 有效 301 只 / 数据源 延时行情 push2delay.eastmoney.com（约滞后几分钟）
