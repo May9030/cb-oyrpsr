@@ -547,3 +547,14 @@
 [2026-12-31 13:33:29] 更新完成 [交易中] 共 307 只 / 有效 300 只 / 数据源 延时行情 push2delay.eastmoney.com（约滞后几分钟）
 [2026-12-31 21:28:28] 已冻结当日收盘最终名单 2026-12-31（Top 20，有效 300 只）
 [2026-12-31 21:28:29] 更新完成 [已收盘] 共 307 只 / 有效 300 只 / 数据源 延时行情 push2delay.eastmoney.com（约滞后几分钟）
+[2027-01-01 13:54:09] 抓取失败 [https://push2delay.eastmoney.com] 第1页 (IRM): Response status code does not indicate success: 502 (Bad Gateway).
+[2027-01-01 13:54:10] 抓取失败 [https://push2delay.eastmoney.com] 第1页 (curl): Conversion from JSON failed with error: Unexpected character encountered while parsing value: <. Path '', line 0, position 0.
+[2027-01-01 13:54:12] 抓取失败 [https://push2.eastmoney.com] 第1页 (IRM): Response status code does not indicate success: 502 (Bad Gateway).
+[2027-01-01 13:54:13] 抓取失败 [https://push2.eastmoney.com] 第1页 (curl): Conversion from JSON failed with error: Unexpected character encountered while parsing value: <. Path '', line 0, position 0.
+[2027-01-01 13:54:16] 抓取失败 [https://1.push2.eastmoney.com] 第1页 (IRM): An error occurred while sending the request.
+[2027-01-01 13:54:23] 抓取失败 [https://2.push2.eastmoney.com] 第1页 (IRM): The request was canceled due to the configured HttpClient.Timeout of 6 seconds elapsing.
+[2027-01-01 13:54:31] 抓取失败 [https://3.push2.eastmoney.com] 第1页 (IRM): The request was canceled due to the configured HttpClient.Timeout of 6 seconds elapsing.
+[2027-01-01 13:54:34] 抓取失败 [https://4.push2.eastmoney.com] 第1页 (IRM): An error occurred while sending the request.
+[2027-01-01 13:54:39] 抓取失败 [https://5.push2.eastmoney.com] 第1页 (IRM): An error occurred while sending the request.
+[2027-01-01 13:54:43] 抓取失败 [https://82.push2.eastmoney.com] 第1页 (IRM): An error occurred while sending the request.
+[2027-01-01 13:54:44] 休市：行情未更新（节假日或非交易时段），跳过
